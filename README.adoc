@@ -192,7 +192,7 @@ Transition actions a declared using `:actions` key of transition definition.
                                           :actions :my-db-action}}} ;; <1>
                        :running {}}})
 ----
-<1> Action is referenced by id, it will be executed when machine transits from `:ready` to `:running` state has recieved `:run` event.
+<1> Action is referenced by id, it will be executed when machine transits from `:ready` to `:running` state has received `:run` event.
     Both single action id (or in-line function) and vector with mix of action ids / inline functions are valid.
 
 [NOTE]
@@ -351,7 +351,7 @@ For the time being please see more information https://xstate.js.org/docs/guides
 === Parallel states
 
 A parallel state node is designated by `:type` key which should contain `:parallel` value. Leaf state nodes of a parallel compound state
-a active simultaneously, as well as they might transition simultaneously if they contain a valid transition for an event being recieved by
+a active simultaneously, as well as they might transition simultaneously if they contain a valid transition for an event being received by
 a machine.
 
 [TIP]
